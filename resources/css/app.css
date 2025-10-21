@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Styles */
+@layer components {
+    /* Message Bubbles - iPhone Style */
+    .message-bubble-sent {
+        @apply bg-indigo-600 text-white rounded-2xl rounded-br-none px-4 py-2 max-w-xs lg:max-w-md break-words shadow-sm;
+    }
+    
+    .message-bubble-received {
+        @apply bg-gray-200 text-gray-900 rounded-2xl rounded-bl-none px-4 py-2 max-w-xs lg:max-w-md break-words shadow-sm;
+    }
+    
+    /* Smooth Transitions */
+    .transition-all-300 {
+        @apply transition-all duration-300 ease-in-out;
+    }
+    
+    /* Card Hover Effect */
+    .card-hover {
+        @apply transition-all duration-200 hover:shadow-xl hover:-translate-y-1;
+    }
+    
+    /* Gradient Backgrounds */
+    .gradient-primary {
+        @apply bg-gradient-to-r from-indigo-600 to-purple-600;
+    }
+    
+    .gradient-secondary {
+        @apply bg-gradient-to-r from-purple-600 to-pink-600;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
+}
